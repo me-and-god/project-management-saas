@@ -1,3 +1,4 @@
+
 # Project Management SaaS
 
 A full-stack project management application built with Next.js, Prisma, and PostgreSQL (Supabase).
@@ -98,7 +99,7 @@ Some of these features are experimental or still in progress.
 
 ## Architecture
 
-
+```text
                     ┌─────────────────────┐
                     │      Next.js        │
                     │      Frontend       │
@@ -123,10 +124,11 @@ Some of these features are experimental or still in progress.
                     └─────────────────────┘
 
 
+---
 
 ## Project Structure
 
-
+```text
 project-management-saas/
 │
 ├── prisma/
@@ -157,7 +159,7 @@ project-management-saas/
 ├── next.config.ts
 ├── tsconfig.json
 └── README.md
-
+```
 
 ---
 
@@ -432,4 +434,3 @@ This project is primarily a learning and portfolio project.
 
 ```
 ```
-
