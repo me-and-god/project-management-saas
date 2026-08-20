@@ -5,9 +5,10 @@ import { useRouter, useSearchParams } from "next/navigation";
 type PageProps = {
     currentPage: number;
     totalPages:number;
+    route: string
 }
 
-const PaginationDiv = ({currentPage, totalPages}: PageProps) => {
+const PaginationDiv = ({currentPage, totalPages, route}: PageProps) => {
   const searchParams = useSearchParams();
   const router = useRouter();
 
@@ -15,7 +16,7 @@ const PaginationDiv = ({currentPage, totalPages}: PageProps) => {
   const updatePage = (newPage: number) => {
     const params = new URLSearchParams(searchParams.toString());
     params.set("page", newPage.toString());
-    router.push(`/projects?${params.toString()}`);
+    router.push(`/${route}?${params.toString()}`);
   };
 
   const handlePrevClick = () => {
@@ -31,7 +32,7 @@ const PaginationDiv = ({currentPage, totalPages}: PageProps) => {
   };
 
   return (
-    <div className="flex justify-center items-center gap-4  mt-20">
+    <div className="flex justify-center items-center gap-4  mt-10">
       <button
         disabled={currentPage <= 1}
         onClick={handlePrevClick}

@@ -66,7 +66,7 @@ const ProjectSection = async({ search, sort, currentPage }: PageParams) => {
                     </Link>
                 ))}
             <Suspense>
-                <PaginationDiv currentPage={currentPage} totalPages={totalPages} />
+                <PaginationDiv currentPage={currentPage} totalPages={totalPages} route="projects"/>
             </Suspense>
             </div>
 

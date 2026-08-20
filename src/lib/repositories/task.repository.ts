@@ -166,11 +166,11 @@ type SearchProps = {
     status?: string;
     priority?: string;
     sort?:string;
-    projectId?:string;
+    currentPage?: number;
 };
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
-export async function SearchTask( {search, status, priority, sort } : SearchProps) {
+export async function SearchTask( {search, status, priority, sort, currentPage } : SearchProps) {
     const where: Prisma.TaskWhereInput = {};
 
     if (search) {
@@ -192,7 +192,19 @@ export async function SearchTask( {search, status, priority, sort } : SearchProp
         where.priority = priority as Priority;
     }
 
-    return prisma.task.findMany({
-        where,
-    })
+    const [tasks, totalCount] = await Promise.all([
+
+        prisma.task.findMany({
+            where,
+            take: 4,
+            skip: ((currentPage ?? 1) - 1) * 4,
+        }),
+
+        prisma.task.count({where,})
+    ]
+    )
+    
+    const totalPages = Math.ceil(totalCount / 4) || 1;
+
+    return { tasks, totalPages}
 }
