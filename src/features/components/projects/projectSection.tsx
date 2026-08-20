@@ -5,11 +5,7 @@ import Link from "next/link";
 import PaginationDiv from "./pagination";
 import { Suspense } from "react";
 import { getAllTasks, getDoneTasks } from "@/lib/repositories/task.repository";
-import {
-  Progress,
-  ProgressLabel,
-  ProgressValue,
-} from "@/components/ui/progress"
+
 import ProgressBar from "@/shared/ProgressBar";
 
 

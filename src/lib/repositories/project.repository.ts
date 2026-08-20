@@ -67,10 +67,17 @@ export async function UpdateProjectById({id, name, description} : Data) {
 
 
 // delete projects
-export async function DeleteProjectById(projectId: string) {
+
+type deleteIDs = {
+    projectId: string;
+    userId: string;
+}
+
+export async function DeleteProjectById({projectId , userId } : deleteIDs) {
     return prisma.project.delete({
         where: {
             id: projectId,
+            ownerId:userId,
         },
     });
 }
