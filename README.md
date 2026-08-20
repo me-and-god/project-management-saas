@@ -1,6 +1,3 @@
-Sure. Here's the complete `README.md` content, ready to paste directly into your file:
-
-````markdown
 # Project Management SaaS
 
 A full-stack project management application built with Next.js, Prisma, and PostgreSQL (Supabase).
@@ -101,7 +98,7 @@ Some of these features are experimental or still in progress.
 
 ## Architecture
 
-```text
+
                     ┌─────────────────────┐
                     │      Next.js        │
                     │      Frontend       │
@@ -124,13 +121,12 @@ Some of these features are experimental or still in progress.
                     │      Supabase       │
                     │     PostgreSQL      │
                     └─────────────────────┘
-````
 
----
+
 
 ## Project Structure
 
-```text
+
 project-management-saas/
 │
 ├── prisma/
@@ -161,7 +157,7 @@ project-management-saas/
 ├── next.config.ts
 ├── tsconfig.json
 └── README.md
-```
+
 
 ---
 
