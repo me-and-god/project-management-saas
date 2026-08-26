@@ -5,9 +5,8 @@ A full-stack project management application built with Next.js, Prisma, and Post
 
 This project was built to practice modern Next.js application development, database integration, project and task management, and real-time application concepts.
 
-## Live Demo
 
-**[view live Demo](https://project-management-saas-flame.vercel.app/)**
+## **[view live Demo](https://project-management-saas-flame.vercel.app/)**
 
 ## GitHub
 
