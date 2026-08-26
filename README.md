@@ -7,7 +7,7 @@ This project was built to practice modern Next.js application development, datab
 
 ## Live Demo
 
-Production: `https://project-management-saas-flame.vercel.app/`
+**[view live Demo](https://project-management-saas-flame.vercel.app/)**
 
 ## GitHub
 
